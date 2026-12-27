@@ -42,3 +42,5 @@ h1{font-size:clamp(48px,min(5.4vw,11vh),84px);line-height:.98;letter-spacing:-.0
 footer p a{white-space:normal}.dots i{position:relative;overflow:visible;width:84px;font-style:normal}.dots span{position:absolute;left:0;top:10px;font:400 14px/1 var(--f);color:var(--t1);opacity:0;transition:opacity .3s}
 :root[data-ch="1"] .dots i:nth-child(1) span,:root[data-ch="2"] .dots i:nth-child(2) span,:root[data-ch="3"] .dots i:nth-child(3) span,:root[data-ch="4"] .dots i:nth-child(4) span,:root[data-ch="5"] .dots i:nth-child(5) span,:root[data-ch="6"] .dots i:nth-child(6) span{opacity:.85}
 @media(max-width:760px){.dots i{width:auto;flex:1}.dots{right:20px;gap:6px}}
+
+.shade{transition:opacity .5s}:root[data-ch="-1"] .shade{opacity:.25}
