@@ -23,6 +23,7 @@ footer{padding:28px 0 88px;font-size:15px}footer .wrap{display:flex;justify-cont
 @media(max-width:1180px) and (min-aspect-ratio:95/100){body .hero h1{font-size:4.3vw}body .hero p,body .step p{font-size:17px}body .hero p{max-width:21em}}
 
 .doc main{padding-block:140px 96px;max-width:760px}.doc h1{font-size:clamp(36px,5vw,56px);margin-bottom:20px}.doc h2{font-size:28px;margin:44px 0 12px}.doc p{color:var(--t2);margin-bottom:12px}.doc a:hover,.small a:hover{color:var(--acc)}
+.flat #gl{display:none}
 @font-face{font-family:Head;src:url(fonts/robc.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{--bg:#070d18;--raise:#132238;--t1:#f3f1ea;--t2:#a9b5c4;--acc:#ffb547;--dot:rgba(240,235,220,.24);--f:Golos,Arial,sans-serif;--h:Head,Arial,sans-serif;--hw:560;--r:6px}
 .shade{background:radial-gradient(120% 95% at 0 100%,rgba(5,10,19,.90) 0,rgba(5,10,19,.62) 34%,rgba(5,10,19,0) 62%),linear-gradient(180deg,rgba(5,10,19,.62) 0,rgba(5,10,19,0) 15%)}
